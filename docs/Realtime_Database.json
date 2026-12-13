@@ -1,0 +1,67 @@
+{
+  "device_01": {
+    "config": {
+      "critical_minutes": 1440,
+      "ics_url": "https://emas3.ui.ac.id/calendar/demolink",
+      "sync_error": "",
+      "sync_now": false,
+      "sync_status": "ok"
+    },
+    "control": {
+      "mute_buzzer": false,
+      "sleep_now": false
+    },
+    "led": {
+      "auto_mode": true,
+      "b": 0,
+      "brightness": 242,
+      "g": 120,
+      "r": 255
+    },
+    "ota": {
+      "bin_url": "https://github.com/hasanaz/dummy",
+      "error_msg": "",
+      "status": "idle",
+      "target_version": "v1.0.3",
+      "trigger": false
+    },
+    "pomodoro": {
+      "duration_sec": 300,
+      "end_epoch": 0,
+      "remaining_sec": 300,
+      "sound_alert": false,
+      "state": "idle"
+    },
+    "status": {
+      "fw_version": "v1.0.3",
+      "last_seen_epoch": 1797171388,
+      "last_sync_epoch": 1797171286,
+      "state": "ONLINE",
+      "wifi": {
+        "rssi": -70,
+        "ssid": "Ingga@A9"
+      }
+    },
+    "tasks": {
+      "212e28b3": {
+        "course": "ENEE605028",
+        "due_epoch": 1797440400,
+        "is_done": false,
+        "title": "Submit Makalah UAS Sistem Embedded 2"
+      }
+    },
+    "wifi_mgr": {
+      "connect_trigger": false,
+      "new_pass": "",
+      "new_ssid": "Ingga@A9",
+      "scan_results": [
+        {
+          "rssi": -58,
+          "sec": true,
+          "ssid": "Ingga@A9"
+        }
+      ],
+      "scan_trigger": false
+    }
+  }
+}
