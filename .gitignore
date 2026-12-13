@@ -1,0 +1,22 @@
+# Kredensial Rahasia
+firmware_esp32/secrets.h
+**/firebase.json
+**/google-services.json
+**/GoogleService-Info.plist
+**/.env
+
+# Flutter & Dart Build Artifacts
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.pub-cache/
+**/.pub/
+**/backup/
+
+# IDE & OS Files
+**/.idea/
+**/*.iml
+**/.vscode/
+**/.DS_Store

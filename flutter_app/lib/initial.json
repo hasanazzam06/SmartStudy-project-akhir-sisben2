@@ -1,0 +1,46 @@
+{
+  "device_01": {
+    "status": {
+      "state": "OFFLINE",
+      "fw_version": "v1.0.0",
+      "last_sync_epoch": 0,
+      "wifi": {
+        "ssid": "",
+        "rssi": 0
+      }
+    },
+    "config": {
+      "ics_url": "https://emas2.ui.ac.id/calendar/export_execute.php?userid=1024",
+      "sync_now": false
+    },
+    "led": {
+      "auto_mode": true,
+      "r": 245,
+      "g": 158,
+      "b": 11,
+      "brightness": 204
+    },
+    "control": {
+      "mute_buzzer": false
+    },
+    "pomodoro": {
+      "state": "IDLE",
+      "duration_sec": 1500,
+      "remaining_sec": 1500,
+      "end_epoch": 0
+    },
+    "tasks": {},
+    "wifi_mgr": {
+      "scan_trigger": false,
+      "connect_trigger": false,
+      "new_ssid": "",
+      "new_pass": "",
+      "scan_results": []
+    },
+    "ota": {
+      "trigger": false,
+      "target_version": "v1.0.0",
+      "bin_url": ""
+    }
+  }
+}
