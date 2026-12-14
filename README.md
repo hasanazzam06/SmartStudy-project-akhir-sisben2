@@ -26,10 +26,12 @@ SmartStudy-project-akhir-sisben2/
 │   ├── Wokwi_simulasion.png        # Tangkapan layar simulasi rangkaian Wokwi
 │   ├── Diagram.json                # File konfigurasi rangkaian simulasi Wokwi
 │   ├── Realtime_Database.json      # Contoh struktur node Firebase Realtime Database
+│   ├── demo_calendar.ics           # Contoh berkas kalender akademik Moodle (.ics)
 │   ├── app_1_tugas.png             # Tangkapan layar dashboard tugas & countdown
 │   ├── app_2_lampu.png             # Tangkapan layar kontrol lampu WS2812B
 │   ├── app_3_pomodoro.png          # Tangkapan layar Pomodoro timer & Deep Sleep
 │   ├── app_4_moodle.png            # Tangkapan layar integrasi kalender Moodle
+│   └── app_5_ota.png               # Tangkapan layar konfigurasi Wi-Fi & Cloud OTA
 │   └── app_5_ota.png               # Tangkapan layar konfigurasi Wi-Fi & Cloud OTA
 ├── firmware_esp32/
 │   ├── firmware_esp32.ino          # Entry point & inisialisasi task FreeRTOS
